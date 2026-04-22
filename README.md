@@ -1,16 +1,60 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1458" height="804" alt="image" src="https://github.com/user-attachments/assets/78999841-affa-4ad6-92d5-d955431aebb3" />
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Apple MacBook Frontend
 
-## Expanding the ESLint configuration
+A modern Apple-inspired MacBook landing page built with **React**, **Vite**, **Tailwind CSS**, **GSAP**, and **React Three Fiber**.  
+This project recreates a premium product showcase experience with smooth animations, a dark Apple-style interface, and an interactive 3D MacBook model.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- Apple-style modern landing page UI
+- Responsive navigation bar
+- Hero section with premium typography and call-to-action buttons
+- Interactive 3D MacBook model
+- Smooth animations using GSAP
+- Scroll-triggered section animations
+- Apple Silicon chip showcase cards
+- Product feature highlight cards
+- Clean footer section
+- Fully responsive layout
+
+## Tech Stack
+
+- **React** – component-based frontend library
+- **Vite** – fast development build tool
+- **Tailwind CSS** – utility-first styling
+- **GSAP** – animations and transitions
+- **Three.js**
+- **@react-three/fiber**
+- **@react-three/drei**
+
+## Future works
+Develop full UI with routes and directions 
+
+## Project Structure
+
+```bash
+Apple-Macbook-Frontend/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Features.jsx
+│   │   ├── Chips.jsx
+│   │   ├── Footer.jsx
+│   │   └── MacbookModel.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+
+
